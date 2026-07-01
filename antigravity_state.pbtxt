@@ -1,0 +1,15 @@
+post_onboarding:  {
+  completed_steps:  POST_ONBOARDING_STEP_TYPE_MANAGER_WELCOME
+  completed_steps:  POST_ONBOARDING_STEP_TYPE_USAGE_MODE
+  completed_steps:  POST_ONBOARDING_STEP_TYPE_AGENT_CONFIGURATION
+  completed_steps:  POST_ONBOARDING_STEP_TYPE_ADD_WORKSPACE
+}
+seen_nuxs:  {
+  uids:  27
+  uids:  26
+}
+agent_onboarding_completed:  AGENT_ONBOARDING_STATE_COMPLETED
+last_selected_agent_model:  MODEL_PLACEHOLDER_M20
+migrate_convos_into_projects:  MIGRATION_STATUS_COMPLETED
+installation_uuid:  "65df2088-a056-42b8-ae3c-b5b74e316ef6"
+migrate_retroactive_projects:  RETROACTIVE_MIGRATION_STATUS_COMPLETED_UNNECESSARY
